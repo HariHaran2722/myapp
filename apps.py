@@ -8,7 +8,7 @@ def get_db():
 @app.route('/')
 
 def home():
-	return'<h1>My python app</h1><p>Running on my server</p>'
+	return'<h1>My python app</h1><p>Version 2 --with Git</p>'
 
 @app.route('/status')
 
